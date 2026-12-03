@@ -42,3 +42,11 @@ boton.addEventListener("click", () => {
     });
 
 });
+
+// Reto final: botón Limpiar
+const botonLimpiar = document.querySelector("#btnLimpiar");
+
+botonLimpiar.addEventListener("click", () => {
+    nombre.value = "";
+    resultado.textContent = "Aquí aparecerá el mensaje...";
+});
